@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>سفير العظمة ابو علي</title>
+  <style>
+    body{
+      margin:0;
+      font-family:'Segoe UI', Tahoma, sans-serif;
+      background:linear-gradient(135deg, #1d2b64, #f8cdda);
+      color:#333;
+      display:flex;
+      flex-direction:column;
+      min-height:100vh;
+    }
+    header{
+      padding:20px;
+      text-align:center;
+      font-size:26px;
+      font-weight:bold;
+      background:rgba(255,255,255,0.25);
+      backdrop-filter:blur(8px);
+      color:#fff;
+    }
+    .page{
+      flex:1;
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+    .active{
+      display:flex;
+    }
+    .options{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:15px;
+      width:100%;
+      max-width:1000px;
+      margin:auto;
+    }
+    .option{
+      background:#fff;
+      color:#333;
+      border-radius:12px;
+      flex:1 1 140px; /* كل خانة تاخذ حجم مرن يبدأ من 140px */
+      max-width:200px; /* لا تتوسع زيادة */
+      height:140px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:16px;
+      font-weight:600;
+      cursor:pointer;
+      box-shadow:0 4px 15px rgba(0,0,0,0.15);
+      transition:transform 0.2s ease, box-shadow 0.2s ease;
+      text-align:center;
+      padding:10px;
+    }
+    .option:hover{
+      transform:translateY(-5px);
+      box-shadow:0 6px 20px rgba(0,0,0,0.25);
+    }
+    .content-box{
+      background:#fff;
+      padding:25px;
+      border-radius:12px;
+      max-width:700px;
+      text-align:center;
+      box-shadow:0 4px 15px rgba(0,0,0,0.15);
+    }
+    h2{margin-bottom:15px; color:#444;}
+    p{font-size:18px; line-height:1.8; color:#555;}
+    .back-btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:10px 20px;
+      border-radius:8px;
+      background:#1d2b64;
+      color:#fff;
+      font-weight:bold;
+      text-decoration:none;
+      transition:background 0.2s ease;
+    }
+    .back-btn:hover{
+      background:#14204a;
+    }
+
+    /* تحسين حجم الخطوص على الموبايل */
+    @media(max-width:480px){
+      header{font-size:22px;}
+      .option{height:120px; font-size:14px;}
+      .content-box{padding:20px;}
+    }
+  </style>
+</head>
+<body>
+
+  <header>سفير العظمة ابو علي</header>
+
+  <!-- الصفحة الرئيسية -->
+  <div id="homePage" class="page active">
+    <div class="options">
+      <div class="option" data-target="page1">العنكود السمين</div>
+      <div class="option" data-target="page2">عباس طاسه</div>
+      <div class="option" data-target="page3">محسن كصه</div>
+      <div class="option" data-target="page4">كنافه</div>
+      <div class="option" data-target="page5">علاوي مارنز</div>
+      <div class="option" data-target="page6">صالح الاجلح</div>
+      <div class="option" data-target="page7">ابن نافع</div>
+      <div class="option" data-target="page8">ابو مهدي استغرار</div>
+      <div class="option" data-target="page9">سلوس</div>
+    </div>
+  </div>
+
+  <!-- الصفحات الداخلية -->
+  <div id="page1" class="page">
+    <div class="content-box">
+      <h2>العنكود السمين</h2>
+      <p>يگولون أكو عنكود عايش بسطح بيت قديم، بس هالعنكود غير شكل… سمين چنّه واحد ماكل تمن ودهن حر!
+      يوم من الأيام قرر يسوي إنجاز بحياته، گال: "هسه أروح أنصب جفصيتي على ذبابة".
+      ظل واقف بالزاوية ينتظر، مرّت الذبابة وشافته، گالت: "هااا! شنو انت مطعم جديد؟"
+      العنكود استحى، گال: "لا والله بس هاذي الوجبة مالت الدايت، إذا ترضين تجين تتغدين ويه آني ترى راح أگعد يمك".
+      الذبابة ضحكت عليه وطارت، وبقى العنكود السمين ينطر، ينطر… لحد ما نام وهو يحلم إنه صار بطل أفلام أكشن!</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page2" class="page">
+    <div class="content-box">
+      <h2>عباس طاسه</h2>
+      <p>عباس طاسه كان عنده طاسه قديمة يستخدمها يشرب مي، يوم شرب بيها شاي، يوم شوربة، يوم بيبسي…
+      يوم من الأيام صاحوا عليه أصحابه: "عباس، هذي مو طاسه، هاي إناء غسيل رجول!"
+      عباس ضحك گال: "وله هاي سر النكهة المميزة!"</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page3" class="page">
+    <div class="content-box">
+      <h2>محسن كصه</h2>
+      <p>محسن كصه دايمًا يلبس طاقية صغيرة ما تغطي راسه، يوم واحد سأل: "ليش هالطاقية نص راس؟"
+      محسن گال: "حتى الدماغ يتنفس، لا يموت من الحر!"
+      قالوله: "زين ليش ما تشيلها؟"
+      گال: "لأن هذي اللي تحمي أفكاري الثمينة".</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page4" class="page">
+    <div class="content-box">
+      <h2>كنافه</h2>
+      <p>(سيتم اضافة المحتوى قريبا)</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page5" class="page">
+    <div class="content-box">
+      <h2>علاوي مارنز</h2>
+      <p>(سيتم اضافة المحتوى قريبا)</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page6" class="page">
+    <div class="content-box">
+      <h2>صالح الاجلح</h2>
+      <p>(سيتم اضافة المحتوى قريبا)</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page7" class="page">
+    <div class="content-box">
+      <h2>ابن نافع</h2>
+      <p>(سيتم اضافة المحتوى قريبا)</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page8" class="page">
+    <div class="content-box">
+      <h2>ابو مهدي استغرار</h2>
+      <p>(سيتم اضافة المحتوى قريبا)</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <div id="page9" class="page">
+    <div class="content-box">
+      <h2>سلوس</h2>
+      <p>(سيتم اضافة المحتوى قريبا)</p>
+      <a href="#" class="back-btn">رجوع للواجهة الرئيسية</a>
+    </div>
+  </div>
+
+  <script>
+    const options = document.querySelectorAll('.option');
+    const pages = document.querySelectorAll('.page');
+    const backBtns = document.querySelectorAll('.back-btn');
+
+    options.forEach(option => {
+      option.addEventListener('click', () => {
+        const targetId = option.getAttribute('data-target');
+        pages.forEach(p => p.classList.remove('active'));
+        document.getElementById(targetId).classList.add('active');
+      });
+    });
+
+    backBtns.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        pages.forEach(p => p.classList.remove('active'));
+        document.getElementById('homePage').classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
